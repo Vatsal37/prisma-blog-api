@@ -1,0 +1,16 @@
+{
+  "name": "prisma-blog-api",
+  "version": "1.0.0",
+  "description": "A blog post api project to learn prisma and practice backend.",
+  "license": "ISC",
+  "author": "Vatsal Vakharia",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1"
+  }
+}
